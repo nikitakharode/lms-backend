@@ -15,7 +15,7 @@ app.use(
   cors({
     origin: [
       "*",
-      "https://lms-frontend-hyau.onrender.com/",
+      "https://lms-backend-su3r.onrender.com/",
       "http://localhost:5173",
       "http://localhost:3000",
       "http://localhost:4173",
